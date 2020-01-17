@@ -34,3 +34,6 @@ We have 10 bits to encode 16 bit Realsense depth data which means range/precissi
 
 For range: 65472 in binary is 10 ones followed by 6 zeroes.\
 For precision: we discard 6 bits of data (64 times worse precision than set in Depth Units).
+
+The range above max P010LE encodable range is returned as 0.
+The clamping is achieved with rs400 advanced mode (no depth processing on the host).
