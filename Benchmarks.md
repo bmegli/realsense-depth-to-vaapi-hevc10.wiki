@@ -13,6 +13,7 @@ The usage values [without](https://github.com/bmegli/realsense-depth-to-vaapi-he
 | High end laptop (2017) | i7-7820HK |Intel HD 630  |    3%/10%     |   0%/14%   |
 
 Here (Kaby Lake) we see that:
+
 - GPU took part in encoding 
    -14% on laptop
    -18% on LattePanda Alpha
