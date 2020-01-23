@@ -14,9 +14,9 @@ The usage values [without](https://github.com/bmegli/realsense-depth-to-vaapi-he
 
 Here (Kaby Lake) we see that:
 
-- GPU took part in encoding 
-   -14% on laptop
-   -18% on LattePanda Alpha
+- GPU took part in encoding
+   - 14% on laptop
+   - 18% on LattePanda Alpha
 - CPU was lightly used
    - 7% of 800% on 4-core HT laptop
    - 7% of 400% on 2-core HT LattePanda Alpha
