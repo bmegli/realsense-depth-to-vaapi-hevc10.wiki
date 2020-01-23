@@ -9,11 +9,15 @@ The usage values [without](https://github.com/bmegli/realsense-depth-to-vaapi-he
 
 | Platform               | CPU       | GPU          |  CPU usage    | GPU usage  |
 |------------------------|-----------|--------------|---------------|------------|
-| Latte Panda Alpha      | M3-7Y30   |Intel HD 615  |   to be done  | to be done |
+| LattePanda Alpha       | M3-7Y30   |Intel HD 615  |    10/17%     |   0%/18%   |
 | High end laptop (2017) | i7-7820HK |Intel HD 630  |    3%/10%     |   0%/14%   |
 
 Here (Kaby Lake) we see that:
-- GPU took part in encoding (14%)
-- CPU was lightly used (7% of 800%, 4 cores with HT)
+- GPU took part in encoding 
+   -14% on laptop
+   -18% on LattePanda Alpha
+- CPU was lightly used
+   - 7% of 800% on 4-core HT laptop
+   - 7% of 400% on 2-core HT LattePanda Alpha
 
 On some architectures it is possible to use hardware/low power HEVC encoding (no GPU usage).
