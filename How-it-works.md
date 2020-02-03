@@ -37,3 +37,16 @@ For precision: we discard 6 bits of data (64 times worse precision than set in D
 
 The range above max P010LE encodable range is returned as 0.
 The clamping is achieved with rs400 advanced mode (no depth processing on the host).
+
+## Depth Units
+
+Example `Depth Units` and resulting range/precision after encoding
+
+| Depth Units | Precision | Range    | Required firmware |
+|-------------|-----------|----------|-------------------| 
+|  0.0001     | 6.4 mm    |6.5472 m  |                   |
+|   0.01      |  64 cm    |654.72 m  |                   |
+| 0.000046875 |   3 mm    |  3.069 m | >= 5.12.1.0       |
+| 0.00003125  |   2 mm    |  2.046 m | >= 5.12.1.0       |
+| 0.000015625 |   1 mm    |  1.023 m | >= 5.12.1.0       |
+ 
