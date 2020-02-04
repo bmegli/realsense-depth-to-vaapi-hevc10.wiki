@@ -40,13 +40,15 @@ The clamping is achieved with rs400 advanced mode (no depth processing on the ho
 
 ## Depth Units
 
-Example `Depth Units` and resulting range/precision after encoding
+Example `Depth Units` and resulting range/precision after encoding:
 
 | Depth Units | Precision | Range    | Required firmware |
 |-------------|-----------|----------|-------------------| 
 |  0.0001     | 6.4 mm    |6.5472 m  |                   |
 |   0.01      |  64 cm    |654.72 m  |                   |
+| 0.000078125‬ |   5 mm    |  5.115 m | >= 5.12.1.0       |
 | 0.000046875 |   3 mm    |  3.069 m | >= 5.12.1.0       |
+| 0.0000390625|   2.5 mm  |  2.5575 m| >= 5.12.1.0       |
 | 0.00003125  |   2 mm    |  2.046 m | >= 5.12.1.0       |
 | 0.000015625 |   1 mm    |  1.023 m | >= 5.12.1.0       |
- 
+| 0.0000078125|   0.5 mm  | 0.5115 m | >= 5.12.1.0       |
