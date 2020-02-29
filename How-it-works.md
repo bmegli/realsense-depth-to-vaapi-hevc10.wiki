@@ -52,3 +52,43 @@ Example `Depth Units` and resulting range/precision after encoding:
 | 0.00003125  |   2 mm    |  2.046 m | >= 5.12.1.0       |
 | 0.000015625 |   1 mm    |  1.023 m | >= 5.12.1.0       |
 | 0.0000078125|   0.5 mm  | 0.5115 m | >= 5.12.1.0       |
+
+## Decoding
+
+There will come time when you will want to decode data and make some use of it.
+
+After decoding HEVC encoded data to [P010LE](https://github.com/bmegli/hardware-video-encoder/issues/18#issuecomment-569501602) the Y plane contains the depth map.
+
+Each value is 2 byte unsigned integer with 10 MSB set, 6 LSB as zeroes. It is enough to multiply the value by the `Depth Units` to get the distance in meters.
+
+### Unprojection
+
+If you need to covert the depth map to point cloud you will need to unproject the point to 3D.
+
+Read the basics in librealsense [Projection in RealSense SDK 2.0](https://github.com/IntelRealSense/librealsense/wiki/Projection-in-RealSense-SDK-2.0).
+
+The unprojection code is in librealsense [`rs2_deproject_pixel_to_point`](https://github.com/IntelRealSense/librealsense/blob/master/include/librealsense2/rsutil.h#L67), this is exactly what you need to do.
+
+It may seem complex but if your camera doesn't use distortion model (like my D435 by default) this simplifies to a few lines of code.
+
+See independent example of unprojection after decoding [here](https://github.com/bmegli/hardware-depth-unprojector/blob/master/hdu.c#L54).
+
+### Camera intrinsics and distortion model
+
+For unprojection you need to get the camera intrinsics (focal points, principal points) and distortion model. See [example](https://github.com/bmegli/realsense-network-hardware-video-encoder/blob/master/rnhve_hevc.cpp#L282).
+
+If the distortion model coefficients are 0 your camera doesn't use distortion model. This simplifies unprojection greatly.
+
+### Caveats
+
+The camera intrinsics are expressed in pixel units and are valid only for the resolution you get them for. Intrinsics scale with resolution but this also depends on factors like changing FOV along changing resolution.
+
+The distortion model doesn't scale with resolution (if your camera uses it).
+
+If you don't know those details it's simplest to read the intrinsics and distortion model directly from the device for the resolution you use.
+
+### All together
+
+See examples:
+- hardware decoder and unprojector [NHVD](https://github.com/bmegli/network-hardware-video-decoder/blob/master/nhvd.cpp)
+- hardware decoder, unprojector and renderer [UNHVD](https://github.com/bmegli/unity-network-hardware-video-decoder)
