@@ -92,3 +92,14 @@ If you don't know those details it's simplest to read the intrinsics and distort
 See examples:
 - hardware decoder and unprojector [NHVD](https://github.com/bmegli/network-hardware-video-decoder/blob/master/nhvd.cpp)
 - hardware decoder, unprojector and renderer [UNHVD](https://github.com/bmegli/unity-network-hardware-video-decoder)
+
+## Beyond depth encoding
+
+I am really surprised you got that far!
+
+The next step in our journey is concerned with adding texture to depth encoding.
+
+[RNHVE](https://github.com/bmegli/realsense-network-hardware-video-encoder) already does that. If you are interested see:
+- its pipelines [documentation](https://github.com/bmegli/realsense-network-hardware-video-encoder/wiki/How-it-works#encoding-pipelines)
+- specifically the [texture encoding](https://github.com/bmegli/realsense-network-hardware-video-encoder/wiki/Infrared-encoding-in-P010LE-UV-plane)
+
