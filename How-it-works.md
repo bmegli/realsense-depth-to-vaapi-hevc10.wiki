@@ -50,8 +50,13 @@ Example `Depth Units` and resulting range/precision after encoding:
 | 0.000046875 |   3 mm    |  3.069 m | >= 5.12.1.0       |
 | 0.0000390625|   2.5 mm  |  2.5575 m| >= 5.12.1.0       |
 | 0.00003125  |   2 mm    |  2.046 m | >= 5.12.1.0       |
+| 0.000023438 |   1.5 mm  | 1.5345 m | >= 5.12.1.0       |
 | 0.000015625 |   1 mm    |  1.023 m | >= 5.12.1.0       |
 | 0.0000078125|   0.5 mm  | 0.5115 m | >= 5.12.1.0       |
+
+The rule is: 
+- divide your desired `Precision` by 64 to get `Depth Units`
+- multiply above `Depth Units` by 65472 to get `Range`
 
 ## Decoding
 
