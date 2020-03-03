@@ -21,4 +21,4 @@ Here (Kaby Lake) we see that:
    - 7% of 800% on 4-core HT laptop
    - 7% of 400% on 2-core HT LattePanda Alpha
 
-On some architectures it is possible to use hardware/low power HEVC encoding (no GPU usage).
+On some architectures it is possible to use hardware/low power HEVC encoding.
