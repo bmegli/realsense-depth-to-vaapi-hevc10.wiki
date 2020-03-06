@@ -72,7 +72,7 @@ See [Decoding](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/De
 
 The video shows point cloud streaming based on the methodology introduced in this repository.
 
-[![Hardware Accelerated Infrared Textured Point Cloud Streaming](http://img.youtube.com/vi/zVIuvWMz5mU/0.jpg)](https://www.youtube.com/watch?v=zVIuvWMz5mU)
+[![Hardware Accelerated Point Cloud Streaming](http://img.youtube.com/vi/qnTxhfNW-_4/0.jpg)](http://www.youtube.com/watch?v=qnTxhfNW-_4)
 
 ## Beyond depth encoding
 
