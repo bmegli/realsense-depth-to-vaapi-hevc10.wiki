@@ -68,6 +68,12 @@ There will come time when you will want to decode data and make some use of it.
 
 See [Decoding](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/Decoding) wiki page for hints.
 
+## Visual Example
+
+The video shows point cloud streaming based on the methodology introduced in this repository.
+
+[![Hardware Accelerated Infrared Textured Point Cloud Streaming](http://img.youtube.com/vi/zVIuvWMz5mU/0.jpg)](https://www.youtube.com/watch?v=zVIuvWMz5mU)
+
 ## Beyond depth encoding
 
 The next logical step is adding texture to depth encoding.
@@ -75,4 +81,4 @@ The next logical step is adding texture to depth encoding.
 [RNHVE](https://github.com/bmegli/realsense-network-hardware-video-encoder) already does that. If you are interested see:
 - its pipelines [documentation](https://github.com/bmegli/realsense-network-hardware-video-encoder/wiki/How-it-works#encoding-pipelines)
 - specifically the [texture encoding](https://github.com/bmegli/realsense-network-hardware-video-encoder/wiki/Infrared-encoding-in-P010LE-UV-plane)
-
+- the [video](https://www.youtube.com/watch?v=zVIuvWMz5mU)
