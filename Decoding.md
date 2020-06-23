@@ -4,7 +4,7 @@ Each value is 2 byte unsigned integer with 10 MSB set, 6 LSB as zeroes. It is en
 
 ## Unprojection
 
-If you need to covert the depth map to point cloud you will need to unproject the point to 3D.
+If you need to covert the depth map to point cloud you will need to unproject the points to 3D.
 
 Read the basics in librealsense [Projection in RealSense SDK 2.0](https://github.com/IntelRealSense/librealsense/wiki/Projection-in-RealSense-SDK-2.0).
 
