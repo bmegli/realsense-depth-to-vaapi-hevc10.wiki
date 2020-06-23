@@ -12,7 +12,7 @@ The unprojection code is in librealsense [`rs2_deproject_pixel_to_point`](https:
 
 It may seem complex but if your camera doesn't use distortion model (like my D435 by default) this simplifies to a few lines of code.
 
-See independent example of unprojection after decoding [here](https://github.com/bmegli/hardware-depth-unprojector/blob/master/hdu.c#L54).
+See independent example of unprojection after decoding [here](https://github.com/bmegli/hardware-depth-unprojector/blob/899f32e8dcf4eea7698cb74ea9882bd5363ec2ea/hdu.c#L61).
 
 ## Camera intrinsics and distortion model
 
