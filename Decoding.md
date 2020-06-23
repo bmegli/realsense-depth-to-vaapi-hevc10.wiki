@@ -16,7 +16,7 @@ See independent example of unprojection after decoding [here](https://github.com
 
 ## Camera intrinsics and distortion model
 
-For unprojection you need to get the camera intrinsics (focal points, principal points) and distortion model. See [example](https://github.com/bmegli/realsense-network-hardware-video-encoder/blob/master/rnhve_hevc.cpp#L282).
+For unprojection you need to get the camera intrinsics (focal points, principal points) and distortion model. See [example](https://github.com/bmegli/realsense-network-hardware-video-encoder/blob/06c1f00c6ce2042e17734c47b345db088d7e7e9f/rnhve_hevc.cpp#L233).
 
 If the distortion model coefficients are 0 your camera doesn't use distortion model. This simplifies unprojection greatly.
 
