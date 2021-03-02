@@ -31,7 +31,6 @@ We have 10 bits to encode 16 bit Realsense depth data which means range/precissi
 - the best precision/worst range is 6.4 mm/6.5472 m (for `Depth Units` 0.0001)
 - the worst precission/best range is 64 cm/654.72 m (for `Depth Units` 0.01)
 - all trade-offs in between are possible
-- firmware >= 5.12.1.0 unlocks higher precision options
 
 For range: 65472 in binary is 10 ones followed by 6 zeroes.\
 For precision: we discard 6 bits of data (64 times worse precision than set in Depth Units).
