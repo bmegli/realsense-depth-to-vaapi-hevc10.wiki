@@ -8,7 +8,7 @@ If you need to convert the depth map to point cloud you will need to unproject t
 
 Read the basics in librealsense [Projection in RealSense SDK 2.0](https://github.com/IntelRealSense/librealsense/wiki/Projection-in-RealSense-SDK-2.0).
 
-The unprojection code is in librealsense [`rs2_deproject_pixel_to_point`](https://github.com/IntelRealSense/librealsense/blob/master/include/librealsense2/rsutil.h#L67), this is exactly what you need to do.
+The unprojection code is in librealsense [`rs2_deproject_pixel_to_point`](https://github.com/IntelRealSense/librealsense/blob/e9f05c55f88f6876633bd59fd1cb3848da64b699/src/rs.cpp#L3505), this is exactly what you need to do.
 
 It may seem complex but if your camera doesn't use distortion model (like my D435 by default) this simplifies to a few lines of code.
 
